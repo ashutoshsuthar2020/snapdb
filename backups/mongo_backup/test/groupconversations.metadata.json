@@ -1,1 +1,0 @@
-{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"groupId":{"$numberInt":"1"}},"name":"groupId_1","background":true,"unique":true}],"uuid":"68a4475267a441aa9639a341fc85fe8e","collectionName":"groupconversations","type":"collection"}
