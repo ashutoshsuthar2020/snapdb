@@ -1,0 +1,47 @@
+logging:
+  level: info
+  file: ./snapdb.log
+
+jobs:
+
+  - name: postgres-prod
+    type: postgres
+    connection:
+      host: localhost
+      port: 5432
+      user: admin
+      password: secret
+      database: mydb
+    schedule: "0 2 * * *"
+    compression: gzip
+    storage:
+      type: local
+      path: ./backups
+
+
+  - name: mysql-prod
+    type: mysql
+    connection:
+      host: localhost
+      port: 3306
+      user: admin
+      password: secret
+      database: mydb
+    schedule: "0 3 * * *"
+    compression: gzip
+    storage:
+      type: local
+      path: ./backups
+
+  - name: mongo-prod
+    type: mongodb
+    connection:
+      host: localhost
+      port: 27017
+      user: root
+      database: mydb
+    schedule: "0 4 * * *"
+    compression: gzip
+    storage:
+      type: local
+      path: ./backups
